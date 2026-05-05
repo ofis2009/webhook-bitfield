@@ -1,0 +1,17 @@
+[package]
+name = "webhook-bitfield"
+version = "0.1.0"
+edition = "2021"
+authors = ["ofis2009"]
+description = "Decode bitflags into named fields from a mask spec"
+license = "MIT"
+
+[lib]
+name = "bitfield_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "webhook-bitfield"
+path = "src/main.rs"
+
+[dependencies]
